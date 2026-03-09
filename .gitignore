@@ -50,7 +50,9 @@ scripts/
 __pycache__/
 *.pyc
 
-# Native libraries (download separately)
+# Native libraries (iOS only - download separately)
 ios/libflutter_doclayout_kit.a
-android/src/main/jniLibs/
 android/src/main/cpp/include/
+
+# Build working directory (not for distribution)
+native_rebuild/
